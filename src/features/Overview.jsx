@@ -3,6 +3,7 @@
 import { useMemo } from 'react'
 import { Activity, ArrowRight, Boxes, Database, ListChecks } from 'lucide-react'
 import Link from 'next/link'
+import Image from 'next/image'
 import StatCard from '../components/dashboard/StatCard'
 import OverviewCharts from '../components/dashboard/OverviewCharts'
 import RecentAlgorithms from '../components/dashboard/RecentAlgorithms'
@@ -28,6 +29,7 @@ export default function Overview() {
           <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">A considered guide to the algorithms and learning tasks in your library.</p>
         </div>
         <div className="flex flex-wrap items-center gap-2.5">
+          <Image src="/ml-explorer-logo.jpg" alt="Machine Learning Explorer logo" width={112} height={112} className="hidden h-24 w-24 rounded-2xl object-cover shadow-lg shadow-slate-900/10 ring-1 ring-slate-900/10 sm:block" />
           <span className="inline-flex items-center gap-2 rounded-lg border border-white/80 bg-white/80 px-3 py-2 text-[11px] font-medium text-slate-500 shadow-sm dark:border-slate-700 dark:bg-slate-900/70 dark:text-slate-300">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" /> {allAlgorithms.length} curated models
           </span>
