@@ -1,7 +1,6 @@
 'use client'
 
 import Link from 'next/link'
-import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import {
   Boxes, ChartNoAxesCombined, LayoutDashboard, ListTree, Shapes, X,
@@ -26,7 +25,9 @@ export default function Sidebar({ open, onClose }) {
       <aside className={`sidebar ${open ? 'sidebar-open' : ''}`}>
         <div className="flex h-[76px] items-center justify-between border-b border-slate-200/80 px-6 dark:border-slate-800">
           <Link href="/" onClick={onClose} className="flex items-center gap-3">
-            <Image src="/ml-explorer-logo.jpg" alt="Machine Learning logo" width={48} height={48} priority className="h-11 w-11 rounded-xl object-cover shadow-sm ring-1 ring-slate-200 dark:ring-slate-700" />
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm shadow-blue-600/20">
+              <ChartNoAxesCombined size={19} strokeWidth={2.2} />
+            </span>
             <span className="max-w-[150px] text-[13px] font-bold leading-4 tracking-tight text-slate-900 dark:text-white">Machine Learning Explorer</span>
           </Link>
           <button onClick={onClose} aria-label="Close navigation" className="icon-button lg:hidden"><X size={19} /></button>
